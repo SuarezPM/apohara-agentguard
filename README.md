@@ -1,3 +1,19 @@
+<!-- archived-notice:start -->
+<div align="center">
+
+![Hackathon Project](https://img.shields.io/badge/HACKATHON-PROJECT-8ADC16?style=for-the-badge&labelColor=0D1117)
+![Status](https://img.shields.io/badge/STATUS-ARCHIVED-6E7681?style=for-the-badge&labelColor=0D1117)
+![Maintenance](https://img.shields.io/badge/MAINTAINED-NO-F85149?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
+> [!IMPORTANT]
+> **This project was built for a hackathon and is no longer actively maintained.**
+> The repository is archived and preserved as-is — code, history and documentation — as part of my portfolio.
+> It stays public for reference; issues and pull requests are closed.
+
+<!-- archived-notice:end -->
+
 <p align="center">
   <img src="assets/banner.svg" alt="APOHARA · AgentGuard — catch the obfuscated destructive command your agent runs" width="100%">
 </p>
